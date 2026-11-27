@@ -24,13 +24,15 @@ import config as C  # noqa: E402
 FIG = os.path.join(C.RESULTS, "figures")
 TAB = os.path.join(C.RESULTS, "tables")
 os.makedirs(FIG, exist_ok=True); os.makedirs(TAB, exist_ok=True)
-COLORS = {"noisy": "tab:gray", "fdm": "tab:blue", "fdm_code": "tab:red", "ddpm": "tab:orange", "fxdecon": "tab:green"}
-NAMES = {"fdm": "FDM", "fdm_code": "FDM (released code)", "ddpm": "DDPM", "fxdecon": "f-x decon"}
+COLORS = {"noisy": "tab:gray", "fdm": "tab:blue", "fdm_code": "tab:red", "ddpm": "tab:orange", "fxdecon": "tab:green", "ldrr": "tab:purple"}
+NAMES = {"fdm": "FDM", "fdm_code": "FDM (released code)", "ddpm": "DDPM", "fxdecon": "f-x decon", "ldrr": "LDRR"}
 
 
 def synthetic():
     for d in sorted(glob.glob(os.path.join(C.RESULTS, "synthetic", "*"))):
         tag = os.path.basename(d)
+        if not os.path.isfile(os.path.join(d, "examples.npy")):
+            continue                     # e.g. extra experiments with their own figures
         s = json.load(open(os.path.join(d, "summary.json")))
         rows = s["rows"]
         ts = [r["t"] for r in rows]
