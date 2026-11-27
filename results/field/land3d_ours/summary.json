@@ -1,0 +1,22 @@
+{
+  "name": "land3d",
+  "weights": "ours",
+  "shape": [
+    1501,
+    230
+  ],
+  "methods": {
+    "fdm": {
+      "time_s": 0.9848408699035645,
+      "mean_local_similarity": 0.23590215732306588
+    },
+    "ddpm": {
+      "time_s": 15.11866283416748,
+      "mean_local_similarity": 0.1321977603857134
+    },
+    "fxdecon": {
+      "time_s": 6.771387338638306,
+      "mean_local_similarity": 0.2628662511676696
+    }
+  }
+}

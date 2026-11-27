@@ -1,0 +1,22 @@
+{
+  "name": "marine3d",
+  "weights": "ours",
+  "shape": [
+    255,
+    701
+  ],
+  "methods": {
+    "fdm": {
+      "time_s": 0.574152946472168,
+      "mean_local_similarity": 0.37785741875459883
+    },
+    "ddpm": {
+      "time_s": 5.643814325332642,
+      "mean_local_similarity": 0.16883427447082563
+    },
+    "fxdecon": {
+      "time_s": 3.5811760425567627,
+      "mean_local_similarity": 0.3292353661745
+    }
+  }
+}

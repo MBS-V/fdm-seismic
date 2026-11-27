@@ -1,0 +1,9 @@
+data/raw/
+third_party/
+logs/
+checkpoints/*
+!checkpoints/fdm_ours_final.pth
+!checkpoints/train_log.csv
+__pycache__/
+*.pyc
+*.zip

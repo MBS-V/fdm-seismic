@@ -1,0 +1,11 @@
+{
+  "name": "land3d",
+  "file": "Stratton3D_32bit.sgy",
+  "kind": "inline",
+  "pick": "inline 155 of 309 (CDP 1-230 per inline)",
+  "dt_s": 0.002,
+  "shape_time_trace": [
+    1501,
+    230
+  ]
+}

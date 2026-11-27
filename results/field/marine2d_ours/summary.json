@@ -1,0 +1,22 @@
+{
+  "name": "marine2d",
+  "weights": "ours",
+  "shape": [
+    1500,
+    120
+  ],
+  "methods": {
+    "fdm": {
+      "time_s": 0.6262192726135254,
+      "mean_local_similarity": 0.08174849999713724
+    },
+    "ddpm": {
+      "time_s": 10.988722324371338,
+      "mean_local_similarity": 0.15360044164712403
+    },
+    "fxdecon": {
+      "time_s": 2.9944374561309814,
+      "mean_local_similarity": 0.07976980159192534
+    }
+  }
+}

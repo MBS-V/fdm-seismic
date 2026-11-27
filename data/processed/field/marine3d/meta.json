@@ -1,0 +1,11 @@
+{
+  "name": "marine3d",
+  "file": "train_seismic.npy",
+  "kind": "npy_inline",
+  "pick": "inline index 200 of 401 (volume (401, 701, 255))",
+  "dt_s": 0.004,
+  "shape_time_trace": [
+    255,
+    701
+  ]
+}

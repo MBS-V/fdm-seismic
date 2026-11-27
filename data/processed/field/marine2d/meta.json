@@ -1,0 +1,11 @@
+{
+  "name": "marine2d",
+  "file": "seismic.segy",
+  "kind": "shot",
+  "pick": "shot 503 (120 traces; 1001 shots in file)",
+  "dt_s": 0.004,
+  "shape_time_trace": [
+    1500,
+    120
+  ]
+}

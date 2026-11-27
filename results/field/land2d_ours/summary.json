@@ -1,0 +1,22 @@
+{
+  "name": "land2d",
+  "weights": "ours",
+  "shape": [
+    1501,
+    1000
+  ],
+  "methods": {
+    "fdm": {
+      "time_s": 3.3856356143951416,
+      "mean_local_similarity": 0.5679739354584539
+    },
+    "ddpm": {
+      "time_s": 123.26396799087524,
+      "mean_local_similarity": 0.31127161522633967
+    },
+    "fxdecon": {
+      "time_s": 32.43992352485657,
+      "mean_local_similarity": 0.49878558346722285
+    }
+  }
+}
