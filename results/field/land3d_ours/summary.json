@@ -15,8 +15,16 @@
       "mean_local_similarity": 0.1321977603857134
     },
     "fxdecon": {
-      "time_s": 6.771387338638306,
-      "mean_local_similarity": 0.2628662511676696
+      "time_s": 13.044500827789307,
+      "mean_local_similarity": 0.18603090458323543
+    },
+    "ldrr": {
+      "time_s": 19.7658269405365,
+      "mean_local_similarity": 0.15917586998058356
     }
+  },
+  "old_python_fxdecon": {
+    "time_s": 6.771387338638306,
+    "mean_local_similarity": 0.2628662511676696
   }
 }

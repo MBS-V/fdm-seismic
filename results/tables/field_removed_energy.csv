@@ -1,0 +1,17 @@
+dataset,method,removed_energy_percent
+land2d,fdm,32.48
+land2d,ddpm,41.89
+land2d,fxdecon,9.07
+land2d,ldrr,16.79
+marine2d,fdm,19.27
+marine2d,ddpm,35.22
+marine2d,fxdecon,6.44
+marine2d,ldrr,5.83
+land3d,fdm,6.43
+land3d,ddpm,8.91
+land3d,fxdecon,4.76
+land3d,ldrr,4.44
+marine3d,fdm,1.38
+marine3d,ddpm,3.03
+marine3d,fxdecon,1.47
+marine3d,ldrr,2.49

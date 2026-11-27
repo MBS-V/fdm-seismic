@@ -13,8 +13,12 @@
       "time_fdm_code_s": 1.7467317581176758,
       "snr_ddpm": 12.096406710226656,
       "time_ddpm_s": 29.25354814529419,
-      "snr_fxdecon": 12.082833365624307,
-      "time_fxdecon_s": 21.016628742218018
+      "snr_fxdecon": 8.522063567832534,
+      "time_fxdecon_s": 74.63478207588196,
+      "snr_fxdecon_py": 12.082833365624307,
+      "time_fxdecon_py_s": 21.016628742218018,
+      "snr_ldrr": 11.482845210186683,
+      "time_ldrr_s": 97.99631595611572
     },
     {
       "t": 100,
@@ -25,8 +29,12 @@
       "time_fdm_code_s": 2.9149489402770996,
       "snr_ddpm": 8.527578093925893,
       "time_ddpm_s": 58.85171318054199,
-      "snr_fxdecon": 7.747171799370392,
-      "time_fxdecon_s": 20.96198797225952
+      "snr_fxdecon": 6.699510506338687,
+      "time_fxdecon_s": 41.192075967788696,
+      "snr_fxdecon_py": 7.747171799370392,
+      "time_fxdecon_py_s": 20.96198797225952,
+      "snr_ldrr": 6.180949778993945,
+      "time_ldrr_s": 89.52790808677673
     },
     {
       "t": 150,
@@ -37,8 +45,12 @@
       "time_fdm_code_s": 2.9213955402374268,
       "snr_ddpm": 5.3807442389208155,
       "time_ddpm_s": 88.73739695549011,
-      "snr_fxdecon": 3.3735694882144145,
-      "time_fxdecon_s": 20.968745946884155
+      "snr_fxdecon": 4.165721430903532,
+      "time_fxdecon_s": 55.69938015937805,
+      "snr_fxdecon_py": 3.3735694882144145,
+      "time_fxdecon_py_s": 20.968745946884155,
+      "snr_ldrr": 0.8409558093512151,
+      "time_ldrr_s": 90.0107319355011
     },
     {
       "t": 200,
@@ -49,8 +61,13 @@
       "time_fdm_code_s": 4.104048728942871,
       "snr_ddpm": 1.4517633567455224,
       "time_ddpm_s": 118.65150737762451,
-      "snr_fxdecon": -1.6311767415646599,
-      "time_fxdecon_s": 21.28748059272766
+      "snr_fxdecon": 0.4174273495554424,
+      "time_fxdecon_s": 50.51970100402832,
+      "snr_fxdecon_py": -1.6311767415646599,
+      "time_fxdecon_py_s": 21.28748059272766,
+      "snr_ldrr": -5.31804976159237,
+      "time_ldrr_s": 103.25887703895569
     }
-  ]
+  ],
+  "baselines": "f-x decon: SeismicLab fx_decon (lf=5, mu=0.01, 0-100 Hz, 40x40, 80%); LDRR: MATdrr drr3d (N=2, K=4, 50x20, 50%); GNU Octave, all test patches"
 }

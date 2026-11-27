@@ -1,0 +1,26 @@
+{
+  "land2d": {
+    "patches": 96,
+    "t_min": 32,
+    "t_median": 121.5,
+    "t_max": 200
+  },
+  "marine2d": {
+    "patches": 12,
+    "t_min": 2,
+    "t_median": 65.5,
+    "t_max": 100
+  },
+  "land3d": {
+    "patches": 24,
+    "t_min": 8,
+    "t_median": 20.0,
+    "t_max": 165
+  },
+  "marine3d": {
+    "patches": 12,
+    "t_min": 10,
+    "t_median": 27.5,
+    "t_max": 62
+  }
+}
