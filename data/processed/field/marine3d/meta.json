@@ -1,9 +1,10 @@
 {
   "name": "marine3d",
   "file": "train_seismic.npy",
-  "kind": "npy_inline",
-  "pick": "inline index 200 of 401 (volume (401, 701, 255))",
+  "pick": "3-D marine: F3 Netherlands, inline index 200",
   "dt_s": 0.004,
+  "dx": 1,
+  "x_label": "Crossline index",
   "shape_time_trace": [
     255,
     701

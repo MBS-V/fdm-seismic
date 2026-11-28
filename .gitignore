@@ -7,3 +7,5 @@ checkpoints/*
 __pycache__/
 *.pyc
 *.zip
+logs_*.txt
+data/processed/baselines/

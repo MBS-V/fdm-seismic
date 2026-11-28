@@ -22,7 +22,8 @@ from src.metrics import snr_db, mean_local_similarity  # noqa: E402
 
 IN = os.path.join(C.DATA_PROC, "baselines", "in")
 OUT = os.path.join(C.DATA_PROC, "baselines", "out")
-SYN_TAGS = {"faultseg": ["faultseg_ours", "faultseg_authors"], "marmousi2": ["marmousi2_ours"], "overthrust": ["overthrust_ours"]}
+SYN_TAGS = {"faultseg": ["faultseg_ours", "faultseg_authors"], "marmousi2": ["marmousi2_ours", "marmousi2_authors"],
+            "overthrust": ["overthrust_ours", "overthrust_authors"]}
 
 
 def synthetic():
@@ -62,8 +63,10 @@ def synthetic():
 
 
 def field():
-    for name in ["land2d", "marine2d", "land3d", "marine3d"]:
-        d = os.path.join(C.RESULTS, "field", f"{name}_ours")
+    for name, w in [(n, w) for n in ["land2d", "marine2d", "land3d", "marine3d"] for w in ("ours", "authors")]:
+        d = os.path.join(C.RESULTS, "field", f"{name}_{w}")
+        if not os.path.isfile(os.path.join(d, "summary.json")):
+            continue
         s = json.load(open(os.path.join(d, "summary.json")))
         noisy = np.load(os.path.join(C.DATA_PROC, "field", name, "noisy.npy")).astype(np.float64)
         o = sio.loadmat(os.path.join(OUT, f"field_{name}.mat"))
@@ -79,7 +82,7 @@ def field():
             np.save(os.path.join(d, f"{m}_denoised.npy"), den.astype(np.float32))
             np.save(os.path.join(d, f"{m}_localsim.npy"), lmap.astype(np.float32))
             s["methods"][m] = {"time_s": float(o[tkey].squeeze()), "mean_local_similarity": float(ls)}
-            print(f"{name} {m}: LS {ls:.4f}, {float(o[tkey].squeeze()):.1f} s")
+            print(f"{name}_{w} {m}: LS {ls:.4f}, {float(o[tkey].squeeze()):.1f} s")
         json.dump(s, open(os.path.join(d, "summary.json"), "w"), indent=2)
 
 

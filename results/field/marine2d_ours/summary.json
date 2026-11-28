@@ -7,24 +7,24 @@
   ],
   "methods": {
     "fdm": {
-      "time_s": 0.6262192726135254,
+      "time_s": 0.6351633071899414,
       "mean_local_similarity": 0.08174849999713724
     },
     "ddpm": {
-      "time_s": 10.988722324371338,
+      "time_s": 11.106277704238892,
       "mean_local_similarity": 0.15360044164712403
     },
     "fxdecon": {
-      "time_s": 10.318646907806396,
-      "mean_local_similarity": 0.07354045395546438
+      "time_s": 10.407682180404663,
+      "mean_local_similarity": 0.07341377149781562
     },
     "ldrr": {
-      "time_s": 9.687856912612915,
-      "mean_local_similarity": 0.03474624312611445
+      "time_s": 9.840226888656616,
+      "mean_local_similarity": 0.04143797590607068
     }
   },
   "old_python_fxdecon": {
-    "time_s": 2.9944374561309814,
+    "time_s": 2.9908547401428223,
     "mean_local_similarity": 0.07976980159192534
   }
 }

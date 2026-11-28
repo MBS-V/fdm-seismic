@@ -1,9 +1,10 @@
 {
   "name": "marine2d",
   "file": "seismic.segy",
-  "kind": "shot",
-  "pick": "shot 503 (120 traces; 1001 shots in file)",
+  "pick": "2-D marine: Viking Graben line 12, shot 503 (120 channels)",
   "dt_s": 0.004,
+  "dx": 1,
+  "x_label": "Channel number",
   "shape_time_trace": [
     1500,
     120

@@ -22,4 +22,4 @@ wait
 grep -h "f-x" logs/octave_*.log
 ls data/processed/baselines/out | wc -l
 conda activate fdm
-python scripts/15_merge_baselines.py && python scripts/09_figures.py
+python scripts/15_merge_baselines.py

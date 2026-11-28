@@ -1,9 +1,10 @@
 {
   "name": "land3d",
   "file": "Stratton3D_32bit.sgy",
-  "kind": "inline",
-  "pick": "inline 155 of 309 (CDP 1-230 per inline)",
+  "pick": "3-D land: Stratton, inline 156 (230 traces)",
   "dt_s": 0.002,
+  "dx": 1,
+  "x_label": "Crossline number",
   "shape_time_trace": [
     1501,
     230

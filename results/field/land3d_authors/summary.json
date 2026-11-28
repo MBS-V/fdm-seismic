@@ -1,0 +1,30 @@
+{
+  "name": "land3d",
+  "weights": "authors",
+  "shape": [
+    1501,
+    230
+  ],
+  "methods": {
+    "fdm": {
+      "time_s": 0.9760758876800537,
+      "mean_local_similarity": 0.22156185603312556
+    },
+    "ddpm": {
+      "time_s": 15.873990058898926,
+      "mean_local_similarity": 0.13961200181717898
+    },
+    "fxdecon": {
+      "time_s": 24.621122121810913,
+      "mean_local_similarity": 0.18603090458322696
+    },
+    "ldrr": {
+      "time_s": 36.83815097808838,
+      "mean_local_similarity": 0.1591758699806146
+    }
+  },
+  "old_python_fxdecon": {
+    "time_s": 6.685634613037109,
+    "mean_local_similarity": 0.2628662511676696
+  }
+}

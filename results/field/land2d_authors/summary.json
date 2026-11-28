@@ -1,0 +1,30 @@
+{
+  "name": "land2d",
+  "weights": "authors",
+  "shape": [
+    1501,
+    1000
+  ],
+  "methods": {
+    "fdm": {
+      "time_s": 3.3707728385925293,
+      "mean_local_similarity": 0.6086345832644423
+    },
+    "ddpm": {
+      "time_s": 124.95919895172119,
+      "mean_local_similarity": 0.37268866784173993
+    },
+    "fxdecon": {
+      "time_s": 125.00987982749939,
+      "mean_local_similarity": 0.43226758650660396
+    },
+    "ldrr": {
+      "time_s": 87.42419791221619,
+      "mean_local_similarity": 0.3430097223877322
+    }
+  },
+  "old_python_fxdecon": {
+    "time_s": 32.000094413757324,
+    "mean_local_similarity": 0.49878558346722285
+  }
+}

@@ -1,9 +1,10 @@
 {
   "name": "land2d",
   "file": "R_21.SGY",
-  "kind": "stack",
-  "pick": "USGS NPRA regional line R-21, first 1000 traces",
+  "pick": "2-D land: USGS NPRA line R-21, CDP 1-1000",
   "dt_s": 0.004,
+  "dx": 1,
+  "x_label": "CDP number",
   "shape_time_trace": [
     1501,
     1000

@@ -1,0 +1,36 @@
+{
+  "name": "marmousi2",
+  "source": "AGL Elastic Marmousi, SEG Wiki",
+  "model_grid_z_x": [
+    2801,
+    1361
+  ],
+  "dz_m": 1.25,
+  "dx_m": 12.5,
+  "vp_range_m_s": [
+    1027.9998779296875,
+    4699.999809265137
+  ],
+  "section_time_trace": [
+    1324,
+    1361
+  ],
+  "dt_s": 0.002,
+  "wavelet": "Ricker 25 Hz",
+  "n_candidates": 280,
+  "n_patches": 100,
+  "patch_corner_grid": 64,
+  "seed": 2026,
+  "sea_floor_twt_s_range": [
+    0.602,
+    0.602
+  ],
+  "patches_twt_s_range": [
+    0.64,
+    2.56
+  ],
+  "patch_distance_km_range": [
+    0.0,
+    16.8
+  ]
+}

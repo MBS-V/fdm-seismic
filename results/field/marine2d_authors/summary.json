@@ -1,0 +1,30 @@
+{
+  "name": "marine2d",
+  "weights": "authors",
+  "shape": [
+    1500,
+    120
+  ],
+  "methods": {
+    "fdm": {
+      "time_s": 0.6290731430053711,
+      "mean_local_similarity": 0.1004277431100558
+    },
+    "ddpm": {
+      "time_s": 11.510579586029053,
+      "mean_local_similarity": 0.12987702555597008
+    },
+    "fxdecon": {
+      "time_s": 10.407682180404663,
+      "mean_local_similarity": 0.07341377149781562
+    },
+    "ldrr": {
+      "time_s": 9.840226888656616,
+      "mean_local_similarity": 0.04143797590607068
+    }
+  },
+  "old_python_fxdecon": {
+    "time_s": 2.9997918605804443,
+    "mean_local_similarity": 0.07976980159192534
+  }
+}

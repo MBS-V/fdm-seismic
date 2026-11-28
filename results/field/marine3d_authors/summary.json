@@ -1,0 +1,30 @@
+{
+  "name": "marine3d",
+  "weights": "authors",
+  "shape": [
+    255,
+    701
+  ],
+  "methods": {
+    "fdm": {
+      "time_s": 0.5657656192779541,
+      "mean_local_similarity": 0.32382327041171677
+    },
+    "ddpm": {
+      "time_s": 6.0183188915252686,
+      "mean_local_similarity": 0.1851068107262612
+    },
+    "fxdecon": {
+      "time_s": 23.360948085784912,
+      "mean_local_similarity": 0.2117341077882618
+    },
+    "ldrr": {
+      "time_s": 19.40570092201233,
+      "mean_local_similarity": 0.14014704052941065
+    }
+  },
+  "old_python_fxdecon": {
+    "time_s": 3.5012242794036865,
+    "mean_local_similarity": 0.3292353661745
+  }
+}

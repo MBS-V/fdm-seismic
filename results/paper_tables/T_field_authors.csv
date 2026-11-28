@@ -1,0 +1,17 @@
+dataset,weights,method,mean_local_similarity,time_s
+land2d,authors,FDM,0.6086,3.37
+land2d,authors,DDPM,0.3727,124.96
+land2d,authors,f-x decon,0.4323,125.01
+land2d,authors,LDRR,0.343,87.42
+marine2d,authors,FDM,0.1004,0.63
+marine2d,authors,DDPM,0.1299,11.51
+marine2d,authors,f-x decon,0.0734,10.41
+marine2d,authors,LDRR,0.0414,9.84
+land3d,authors,FDM,0.2216,0.98
+land3d,authors,DDPM,0.1396,15.87
+land3d,authors,f-x decon,0.186,24.62
+land3d,authors,LDRR,0.1592,36.84
+marine3d,authors,FDM,0.3238,0.57
+marine3d,authors,DDPM,0.1851,6.02
+marine3d,authors,f-x decon,0.2117,23.36
+marine3d,authors,LDRR,0.1401,19.41

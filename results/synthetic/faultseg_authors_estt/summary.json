@@ -1,0 +1,36 @@
+{
+  "data": "faultseg",
+  "weights": "authors",
+  "n": 100,
+  "estimate_t": true,
+  "rows": [
+    {
+      "t": 50,
+      "snr_noisy": 6.423168214852503,
+      "t_estimated_mean": 66.65,
+      "snr_fdm": 13.420499724570757,
+      "time_fdm_s": 1.3129055500030518
+    },
+    {
+      "t": 100,
+      "snr_noisy": 1.5476822081720665,
+      "t_estimated_mean": 114.35,
+      "snr_fdm": 10.090616106252126,
+      "time_fdm_s": 1.7634809017181396
+    },
+    {
+      "t": 150,
+      "snr_noisy": -0.8377794762572007,
+      "t_estimated_mean": 167.6,
+      "snr_fdm": 6.6564112176748145,
+      "time_fdm_s": 1.764552116394043
+    },
+    {
+      "t": 200,
+      "snr_noisy": -2.0616422122552085,
+      "t_estimated_mean": 199.9,
+      "snr_fdm": 3.840068319911535,
+      "time_fdm_s": 2.360381603240967
+    }
+  ]
+}
