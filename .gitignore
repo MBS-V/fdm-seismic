@@ -9,3 +9,4 @@ __pycache__/
 *.zip
 logs_*.txt
 data/processed/baselines/
+submission_DAT102_FDM.zip

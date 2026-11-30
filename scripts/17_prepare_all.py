@@ -77,7 +77,7 @@ def draw_patches(sec, floor, seed=C.SEED, n=N_TEST):
             if t0 >= floor[x0:x0 + PS].max() + 5 and sec[t0:t0 + PS, x0:x0 + PS].std() > 0.05:
                 cands.append((t0, x0))
     if len(cands) < n:
-        sys.exit(f"only {len(cands)} valid patch positions (need {n}) - send this output to Claude")
+        sys.exit(f"only {len(cands)} valid patch positions (need {n}) - check the data files")
     rng = np.random.default_rng(seed)
     pick = rng.choice(len(cands), size=min(n, len(cands)), replace=False)
     locs = np.array([cands[i] for i in pick])
